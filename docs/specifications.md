@@ -241,7 +241,7 @@ C ABI。正は `crates/nablaskk-ffi/include/nablaskk.h`、Swift ラッパーは
   変えない。`docs/audit/` の監査記録はコミット後に変えない(adr-guard が
   git の pre-commit hook と CI で検査する。Claude Code の hook は利用者の全体の設定
   `~/.claude/settings.json` で入れる)。文書の中の ADR の参照にはリンクを付ける
-  (CI の adr-guard が検査する)。CI の adr-guard は v0.13.1 で、ADR の番号の重複も検査する。
+  (CI の adr-guard が検査する)。CI の adr-guard は v0.14.0（[ADR 0030](adr/0030-update-adr-guard-to-v0.14.0.md)）で、ADR の番号の重複も検査する。
   CI が検査する範囲は、pull request では base から、push では push 前の ref から。タグや新しい
   ブランチの push(push 前の ref が無い)では、main との分岐点から検査する
   ([ADR 0028](adr/0028-adr-check-base-for-new-refs.md))。
